@@ -1,0 +1,174 @@
+"ID","Team","Title","Description","Status","Estimate","Priority","Project ID","Project","Creator","Assignee","Labels","Cycle Number","Cycle Name","Cycle Start","Cycle End","Created","Updated","Started","Triaged","Completed","Canceled","Archived","Due Date","Parent issue","Initiatives","Project Milestone ID","Project Milestone","SLA Status","UUID","Time in status (minutes)","Related to","Blocked by","Duplicate of"
+"MIN-5","Minhazul Fahim","Order History: Successful order history entries are displayed in red.","Completed order records in the Order History section are shown in red text. Red is commonly used for errors, warnings, or failed transactions and can confuse users.
+
+**Actual Result:**
+
+Order history text is displayed in red
+
+**Steps :**
+
+1. Place an order.
+2. Scroll to the ""Orders history"" section.
+3. Observe the color of the order entry.
+
+   ![Menu Calculator.png](https://uploads.linear.app/6e9c5a47-796f-4d0d-a55c-d002f7b45fd2/176c5694-b444-4618-a1de-f2cc83bc647e/71c64b6a-d12f-4efe-81c8-fb2169a2f1ed?signature=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiLzZlOWM1YTQ3LTc5NmYtNGQwZC1hNTVjLWQwMDJmN2I0NWZkMi8xNzZjNTY5NC1iNDQ0LTQ2MTgtYTFkZS1mMmNjODNiYzY0N2UvNzFjNjRiNmEtZDEyZi00ZWZlLTgxYzgtZmIyMTY5YTJmMWVkIiwiaWF0IjoxNzgyNTQwNDIxLCJleHAiOjE3ODUxNzEzMDF9.h6te3Z61qkEHU6wbqQFrLt8SqwnGwaXGsKLph7hg-LQ)","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Mon Jun 08 2026 23:21:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"53c6159a-d3ce-4dc7-b49a-8669ca01b932",24260,,,
+"MIN-28","Minhazul Fahim","Payment Calculation: Discrepancy Between Order Total and Actual Debited Amount","* When placing an order, the system calculates and displays one total amount but debits a completely different amount from the user's balance.
+* **Steps to Reproduce:**
+  1. Select ""Two scrambled eggs 70 rub."" and ""Open Buffet 350 rub."" (Total shown: 420 rubles).
+  2. Click the ""MAKE THE ORDER"" button.
+* **Expected Result:** The account balance should be debited by {**}420 rubles{**}, and the history log should display 420 rubles.
+* **Actual Result:** Discrepancy Between Order Total and Actual Debited Amount.
+
+  ![Screenshot 2026-06-11 152735.png](https://uploads.linear.app/6e9c5a47-796f-4d0d-a55c-d002f7b45fd2/577d66b5-6167-4694-8e97-000d1853a667/0d7de5ea-e536-4200-940f-d5c93b6951c1?signature=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiLzZlOWM1YTQ3LTc5NmYtNGQwZC1hNTVjLWQwMDJmN2I0NWZkMi81NzdkNjZiNS02MTY3LTQ2OTQtOGU5Ny0wMDBkMTg1M2E2NjcvMGQ3ZGU1ZWEtZTUzNi00MjAwLTk0MGYtZDVjOTNiNjk1MWMxIiwiaWF0IjoxNzgyNTQwNDIxLCJleHAiOjE3ODUxNzEzMDF9.IEOEfTTBxWg91QLFDkJHMAYvnaJUM4KAofwxjNT7eJ4)","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Thu Jun 11 2026 12:30:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"34fb8eca-f4e7-4633-b871-7b6442e7a9bd",17300,,,
+"MIN-27","Minhazul Fahim","Payment: No confirmation before account balance deduction","**Steps:**
+
+1. Select menu item.
+2. Click MAKE THE ORDER.
+
+**Expected Result:**
+Confirmation popup should appear.
+
+**Actual Result:**
+No confirmation before account balance deduction.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Thu Jun 11 2026 12:44:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"88561ba3-aeb2-44f3-8829-d963bfb08e48",17300,,,
+"MIN-26","Minhazul Fahim","Pricing & Calculation: Price Discrepancy on Order 2 (Pilaf Only)","* **Steps to Reproduce:**
+  1. Select a clean session where the balance is 15086.45
+  2. Check the box for ""Pilaf 150 rub."".
+  3. Click the ""MAKE THE ORDER"" button.
+* **Expected Result:** The account balance decreases by exactly 150 rubles to. 14936.45
+* **Actual Result:** The account balance decreases by only 100 rubles to 14986.45, undercharging the user by 50 rubles.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Thu Jun 11 2026 12:53:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"ee525847-0d9b-4fb3-84dd-980ecfde9d0b",17300,,,
+"MIN-25","Minhazul Fahim","Order Management: The item name converts to lowercase.","* **Steps to Reproduce:**
+  1. Select ""Open Buffet 350 rub."".
+  2. Click ""MAKE THE ORDER"" and look at the ""Orders history:"" section.
+* **Expected Result:** The item text preserves its official title casing: Open Buffet.
+* **Actual Result:** The item name converts to lowercase.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Thu Jun 11 2026 12:59:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"347c2590-46c6-4a41-bef1-c0191b9754ac",17300,,,
+"MIN-24","Minhazul Fahim","Layout: Isolated Floating Layout for the Time Clock Block","* **Steps to Reproduce:**
+  1. View the position of the live ticking clock element relative to other form fields.
+* **Expected Result:** The clock sits inside a labeled container or follows a clear structural design line.
+* **Actual Result:** The clock floats loosely on the right side of the card without alignment anchors.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Thu Jun 11 2026 13:05:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"31884938-355c-4cbe-a702-cd189a95b322",17300,,,
+"MIN-23","Minhazul Fahim","Order Validation: Order button is enabled when order amount is 0","**Steps:**
+
+1. Open Menu Calculator.
+2. Do not select any menu item.
+3. Observe order amount = 0.
+4. Check MAKE THE ORDER button.
+
+**Expected Result:**
+Button should be disabled until at least one item is selected.
+
+**Actual Result:**
+Order button is enabled when order amount is 0.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Thu Jun 11 2026 20:49:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"11e752ba-c1d9-4bad-9181-f4c1577c3272",17300,,,
+"MIN-22","Minhazul Fahim","Order Processing: User can attempt order submission without selecting food","**Steps:**
+
+1. Open application.
+2. Leave all checkboxes unchecked.
+3. Click MAKE THE ORDER.
+
+**Expected Result:**
+Validation message should appear.
+
+**Actual Result:**
+User can attempt order submission without selecting food.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Thu Jun 11 2026 20:52:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"188434a1-d568-4e6f-9c2b-5e0b139bd294",17300,,,
+"MIN-21","Minhazul Fahim","Order Validation: No validation message displayed for empty order","**Steps:**
+
+1. Open application.
+2. Click order button with no selection.
+
+**Expected Result:**
+Display ""Please select at least one item.""
+
+**Actual Result:** No validation message displayed for empty order.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Thu Jun 11 2026 21:03:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"b49a5cfd-31ee-4860-9a49-d25f28b34b19",17300,,,
+"MIN-20","Minhazul Fahim","Order History: Reverted Currency abbreviation style in history blocks","* **Steps :**
+  1. Complete any order transaction.
+  2. Read the currency text at the end of the order line and compare it to the summary line above.
+* **Expected Result:** The history block matches the summary line notation (rubles).
+* **Actual Result:** Reverted Currency Abbreviation Style in History Blocks.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Thu Jun 11 2026 21:06:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"2b5f9855-dba5-48ed-8632-6d105c342404",17300,,,
+"MIN-19","Minhazul Fahim","Order Processing: Lack of Input Disablement Prevention During Action Processing","**Steps :**
+
+1. Select any food item.
+2. Click ""MAKE THE ORDER"" and rapidly toggle other checkboxes while the system processes.
+
+* **Expected Result:** All checkboxes and buttons temporarily enter a `disabled` state to protect form integrity.
+* **Actual Result:** Lack of Input Disablement Prevention During Action Processing.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Fri Jun 12 2026 09:36:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"fe9d37bf-47ef-430e-ba50-5fd1a18aabae",17300,,,
+"MIN-18","Minhazul Fahim","Text Formatting: An extra space character is included, rendering it as v 1.0","**Steps :**
+\*
+
+1. Direct attention to the top right corner of the application navbar window.
+
+* **Expected Result:** The version label uses standard software notation: ""{**}**`v1.0""`**{**}
+* **Actual Result:** An extra space character is included, rendering it as v 1.0","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Fri Jun 12 2026 09:42:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"79a03b46-ea9b-4cbd-abff-00c94a2db486",17300,,,
+"MIN-17","Minhazul Fahim","UI Alignment: The arrow element sits slightly lower than the bounding box center line","**Steps :**
+
+1. Open the ""Menu for"" dropdown option box panel and look at the select arrow icon.
+
+* **Expected Result:** The arrow indicator is perfectly centered vertically relative to the input container.
+* **Actual Result:** The arrow element sits slightly lower than the bounding box center line.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Fri Jun 12 2026 09:45:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"3ad67f32-9f07-47ec-ab41-5c53a67f9b23",17300,,,
+"MIN-16","Minhazul Fahim","UI Layout : The row container background remains completely static","**Steps :**  
+        1.Move the mouse cursor over the white space of any menu item choice row.
+
+* **Expected Result:** The row container triggers a light background tint or border change on hover.
+* **Actual Result:** The row container background remains completely static.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Fri Jun 12 2026 09:49:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"76748f88-cb15-41b0-9ae3-4c41af8752ea",17300,,,
+"MIN-15","Minhazul Fahim","Balance Management: Account balance increases after submitting an empty order.","**Steps:**
+
+1. Attempt to submit an empty order layout on Friday.
+2. Check the updated value of the Account Balance field at the top.
+
+* **Expected Result:** The account balance must remain unchanged.
+* **Actual Result:** Account balance incorrectly increases after submitting an empty order.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Fri Jun 12 2026 09:59:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"76946a30-b859-4200-831f-b4534f407df7",17300,,,
+"MIN-14","Minhazul Fahim","Order History: Multiple duplicate history logs generated from a single empty order submission click","**Steps :**
+
+1. Click **MAKE THE ORDER** on an empty menu selection card.
+2. Inspect the newly appended elements in the history view.
+
+* **Expected Result:** Zero history elements are added.
+* **Actual Result:** Multiple duplicate history logs generated from a single empty order submission click.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Fri Jun 12 2026 10:01:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"eb001333-962b-4329-9039-18e0a9d9c56f",17300,,,
+"MIN-13","Minhazul Fahim","Order Validation: Permanent locking of the empty order validation alert state","**Steps :**
+
+1. Click **MAKE THE ORDER** on an empty list to pop up the error banner.
+2. Select an item from the checklist.
+
+* **Expected Result:** The validation warning should automatically disappear once valid inputs/items are checked.
+* **Actual Result:** Permanent locking of the empty order validation alert state.","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Fri Jun 12 2026 10:07:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"56ae63e7-b95e-4af0-8ac8-22a97cf4c6a5",17300,,,
+"MIN-12","Minhazul Fahim","Account Balance: The account balance text changes to NaN","* **Steps to Reproduce:**
+  1. Open the Menu Calculator application.
+  2. Leave all checkboxes unchecked (The amount of your order is 0 rubles).
+  3. Click on the **MAKE THE ORDER** button.
+* **Expected Result:** An error message should appear, and the account balance must remain unchanged ({{{}15,456.45{}}}).
+* **Actual Result:** The account balance text changes to {**}NaN{**}.
+
+  [826709c2-b59c-4fe1-9c8c-01713e24eaa5](https://uploads.linear.app/6e9c5a47-796f-4d0d-a55c-d002f7b45fd2/6c87def7-27f9-48ff-98eb-e6fd2664d4f0/826709c2-b59c-4fe1-9c8c-01713e24eaa5?signature=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiLzZlOWM1YTQ3LTc5NmYtNGQwZC1hNTVjLWQwMDJmN2I0NWZkMi82Yzg3ZGVmNy0yN2Y5LTQ4ZmYtOThlYi1lNmZkMjY2NGQ0ZjAvODI2NzA5YzItYjU5Yy00ZmUxLTljOGMtMDE3MTNlMjRlYWE1IiwiaWF0IjoxNzgyNTQwNDIxLCJleHAiOjE3ODUxNzEzMDF9.RdTwVnAfokKqvVTXVtRgV1elgJ_ztnknDplXWpMvNWU)","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Sat Jun 13 2026 22:38:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"d961f833-0b18-4cf0-9b6a-2d8b8be34e0a",17300,,,
+"MIN-11","Minhazul Fahim","Order History: Failed empty order is successfully added to the history log","* **Steps to Reproduce:**
+  1. Leave all food items unchecked.
+  2. Click the **MAKE THE ORDER** button.
+  3. Check the ""Orders history:"" section at the bottom.
+* **Expected Result:** The system denies the transaction via an error banner, and no entry is added to the history log.
+* **Actual Result:** Failed empty order is successfully added to the history log.
+
+  [f77afbf3-7c38-4200-9e93-b3088304af11](https://uploads.linear.app/6e9c5a47-796f-4d0d-a55c-d002f7b45fd2/d8d61e8c-5541-4503-9988-825f858cab1e/f77afbf3-7c38-4200-9e93-b3088304af11?signature=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiLzZlOWM1YTQ3LTc5NmYtNGQwZC1hNTVjLWQwMDJmN2I0NWZkMi9kOGQ2MWU4Yy01NTQxLTQ1MDMtOTk4OC04MjVmODU4Y2FiMWUvZjc3YWZiZjMtN2MzOC00MjAwLTllOTMtYjMwODgzMDRhZjExIiwiaWF0IjoxNzgyNTQwNDIxLCJleHAiOjE3ODUxNzEzMDF9.X4EM9ohNfaldU44P2Aehk8z138P7toH1S4DSIDm5m4U)","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Sat Jun 13 2026 22:42:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"a5810b57-3413-445f-bde8-318e7dfe321e",17300,,,
+"MIN-10","Minhazul Fahim","Order Processing : Financial debit calculation in history for Tuesday order is wrong","* **Steps to Reproduce:**
+  1. Select **Tuesday** from the ""Menu for"" dropdown list.
+  2. Check **Broccoli Cream Soup 130 rub.** and **Bread 1 rub.** (Total order amount shows 131 rubles).
+  3. Click {**}MAKE THE ORDER{**}.
+* **Expected Result:** The history log entry should show a debit of **131 rub.**
+* **Actual Result:** Financial debit calculation in history for Tuesday order is **81 rub.**
+
+  [e22bccbe-a2cd-4378-bae2-932a53a42c40](https://uploads.linear.app/6e9c5a47-796f-4d0d-a55c-d002f7b45fd2/16a751d0-2aa3-4290-a8f9-9e213d26e9a4/e22bccbe-a2cd-4378-bae2-932a53a42c40?signature=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiLzZlOWM1YTQ3LTc5NmYtNGQwZC1hNTVjLWQwMDJmN2I0NWZkMi8xNmE3NTFkMC0yYWEzLTQyOTAtYThmOS05ZTIxM2QyNmU5YTQvZTIyYmNjYmUtYTJjZC00Mzc4LWJhZTItOTMyYTUzYTQyYzQwIiwiaWF0IjoxNzgyNTQwNDIxLCJleHAiOjE3ODUxNzEzMDF9.cgXgKiAgujYslk_jS0WV-GkpIaRv6dH281I6c1QV0Os)","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Sat Jun 13 2026 22:50:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"427ef0ea-39ae-464a-b7a3-0a4a44419fba",17300,,,
+"MIN-9","Minhazul Fahim","Order History: Inconsistent casing conversion for Broccoli Cream Soup in history log","* **Steps to Reproduce:**
+  1. Select **Tuesday** and check **Broccoli Cream Soup 130 rub.**
+  2. Click **MAKE THE ORDER** and view the history row.
+* **Expected Result:** Item names in history should preserve their original menu capitalization layout ({**}Broccoli Cream Soup{**}).
+* **Actual Result:** Inconsistent casing conversion for Broccoli Cream Soup in history log.
+
+  [1740ae86-1842-4a57-bcbd-b3a98419f395](https://uploads.linear.app/6e9c5a47-796f-4d0d-a55c-d002f7b45fd2/c859ad9a-9b0a-49c9-9fc1-aa90adb391d4/1740ae86-1842-4a57-bcbd-b3a98419f395?signature=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiLzZlOWM1YTQ3LTc5NmYtNGQwZC1hNTVjLWQwMDJmN2I0NWZkMi9jODU5YWQ5YS05YjBhLTQ5YzktOWZjMS1hYTkwYWRiMzkxZDQvMTc0MGFlODYtMTg0Mi00YTU3LWJjYmQtYjNhOTg0MTlmMzk1IiwiaWF0IjoxNzgyNTQwNDIxLCJleHAiOjE3ODUxNzEzMDF9.dbauLl_2owpTbxyqMNRudC_GE9wcvIrIYf-UaGHkg04)","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Sat Jun 13 2026 23:00:00 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"4aa829e0-b3d7-4bf5-afda-3870402a66fd",17300,,,
+"MIN-7","Minhazul Fahim","Order Processing: Users cannot delete mistakes or clear history entries","* **Steps to Reproduce:**
+  1. Look closely at the list entries under the **Orders history:** header block.
+* **Expected Result:** An action button like ""Cancel Order"" or ""Remove"" allows managing historical rows.
+* **Actual Result:** Users cannot delete mistakes or clear history entries.
+
+  [a41364a8-6a22-4352-8215-bcbadc3847cf](https://uploads.linear.app/6e9c5a47-796f-4d0d-a55c-d002f7b45fd2/ccb460f0-bd88-495e-a66c-dfeaef92be40/a41364a8-6a22-4352-8215-bcbadc3847cf?signature=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiLzZlOWM1YTQ3LTc5NmYtNGQwZC1hNTVjLWQwMDJmN2I0NWZkMi9jY2I0NjBmMC1iZDg4LTQ5NWUtYTY2Yy1kZmVhZWY5MmJlNDAvYTQxMzY0YTgtNmEyMi00MzUyLTgyMTUtYmNiYWRjMzg0N2NmIiwiaWF0IjoxNzgyNTQwNDIxLCJleHAiOjE3ODUxNzEzMDF9.CYgalgT_XCyD6iYw-E3yNm23bAOIeAuDiH9jxUM8-ss)","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Mon Jun 15 2026 05:46:09 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"c55afcc6-60d3-4f71-bc78-39c2e92477e3",17300,,,
+"MIN-8","Minhazul Fahim","Order Processing: Lack of transaction confirmation step prior to order finalization","* **Steps to Reproduce:**
+  1. Check any dish box item.
+  2. Click the **MAKE THE ORDER** button.
+* **Expected Result:** A modal window or overlay prompts: *""Confirm your order total?""* to protect against accidental clicks.
+* **Actual Result:**  Lack of transaction confirmation step prior to order finalization.
+
+  [d470cd77-80ca-4bfe-b961-13d9e054e8ac](https://uploads.linear.app/6e9c5a47-796f-4d0d-a55c-d002f7b45fd2/34f5672b-848f-48c0-8187-0809d30119e1/d470cd77-80ca-4bfe-b961-13d9e054e8ac?signature=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiLzZlOWM1YTQ3LTc5NmYtNGQwZC1hNTVjLWQwMDJmN2I0NWZkMi8zNGY1NjcyYi04NDhmLTQ4YzAtODE4Ny0wODA5ZDMwMTE5ZTEvZDQ3MGNkNzctODBjYS00YmZlLWI5NjEtMTNkOWUwNTRlOGFjIiwiaWF0IjoxNzgyNTQwNDIxLCJleHAiOjE3ODUxNzEzMDF9.PYbr1TyMvjEQniwP_yhu-unJTyBwqjYH3apoyIBYmpo)","Open",,"No priority",,,,,"Bug, Migrated",,,,,"Mon Jun 15 2026 05:46:09 GMT+0000 (GMT+00:00)","Sat Jun 27 2026 06:04:49 GMT+0000 (GMT+00:00)",,,,,,,,"",,,,"73c7f2b8-5bcd-425c-a146-487ce9e94a44",17300,,,
